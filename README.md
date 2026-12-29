@@ -2,7 +2,7 @@
 
 ## 中文說明
 
-拿鐵遊戲館的遊戲目錄，共 19 款已上架遊戲，另有《餘震》敬請期待。已上架作品可在 itch.io 遊玩：https://latte-games99999.itch.io/
+拿鐵遊戲館的遊戲目錄，共 20 款已上架遊戲，另有《餘震》敬請期待。已上架作品可在 itch.io 遊玩：https://latte-games99999.itch.io/
 
 ### 遊戲列表
 
@@ -25,13 +25,14 @@
 17. [latte-slot-adventure](https://latte-games99999.itch.io/latte-slot-adventure)
 18. [latte-flame-dungeon](https://latte-games99999.itch.io/latte-flame-dungeon)
 19. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
-20. 餘震（未上架，敬請期待）
+20. [latte-dark-mmo](https://latte-games99999.itch.io/latte-dark-mmo)
+21. 餘震（未上架，敬請期待）
 
 ---
 
 ## English
 
-This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 19 released games, with Aftershock coming soon. Released titles are playable on itch.io: https://latte-games99999.itch.io/
+This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 20 released games, with Aftershock coming soon. Released titles are playable on itch.io: https://latte-games99999.itch.io/
 
 ### Game List
 
@@ -54,7 +55,8 @@ This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 19 rele
 17. [latte-slot-adventure](https://latte-games99999.itch.io/latte-slot-adventure)
 18. [latte-flame-dungeon](https://latte-games99999.itch.io/latte-flame-dungeon)
 19. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
-20. 餘震 (Aftershock) — not yet released, coming soon
+20. [latte-dark-mmo](https://latte-games99999.itch.io/latte-dark-mmo)
+21. 餘震 (Aftershock) — not yet released, coming soon
 
 ## itch.io
 
