@@ -1,0 +1,34 @@
+name: Add AdSense
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Insert AdSense into every page head
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          snippet='<meta name="author" content="拿鐵遊戲館"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3171098071256775" crossorigin="anonymous"></script>'
+          count=0
+          for p in sorted(pathlib.Path('.').rglob('*.html')):
+              s=p.read_text(encoding='utf-8')
+              if 'ca-pub-3171098071256775' in s:
+                  continue
+              if '<head>' not in s:
+                  raise SystemExit(f'no head: {p}')
+              p.write_text(s.replace('<head>','<head>'+snippet,1),encoding='utf-8')
+              count+=1
+              print(p)
+          print('updated',count)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "拿鐵遊戲館"
+          git config user.email "374185414+latte-game-hall@users.noreply.github.com"
+          git add -A
+          git commit -m "加入 AdSense 至每個頁面 head — 拿鐵遊戲館"
+          git push
