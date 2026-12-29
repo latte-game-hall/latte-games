@@ -2,7 +2,7 @@
 
 ## 中文說明
 
-拿鐵遊戲館的遊戲目錄，共 16 款遊戲。已上架作品可在 itch.io 遊玩：https://latte-games99999.itch.io/
+拿鐵遊戲館的遊戲目錄，共 17 款遊戲。已上架作品可在 itch.io 遊玩：https://latte-games99999.itch.io/
 
 ### 遊戲列表
 
@@ -21,13 +21,14 @@
 13. [latte-super-mecha](https://latte-games99999.itch.io/latte-super-mecha)
 14. [latte-midnight](https://latte-games99999.itch.io/latte-midnight)
 15. [latte-divine](https://latte-games99999.itch.io/latte-divine)
-16. 餘震（未上架，敬請期待）
+16. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
+17. 餘震（未上架，敬請期待）
 
 ---
 
 ## English
 
-This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 16 games. Released titles are playable on itch.io: https://latte-games99999.itch.io/
+This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 17 games. Released titles are playable on itch.io: https://latte-games99999.itch.io/
 
 ### Game List
 
@@ -46,7 +47,8 @@ This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 16 game
 13. [latte-super-mecha](https://latte-games99999.itch.io/latte-super-mecha)
 14. [latte-midnight](https://latte-games99999.itch.io/latte-midnight)
 15. [latte-divine](https://latte-games99999.itch.io/latte-divine)
-16. 餘震 (Aftershock) — not yet released, coming soon
+16. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
+17. 餘震 (Aftershock) — not yet released, coming soon
 
 ---
 
