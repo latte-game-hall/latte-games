@@ -2,7 +2,7 @@
 
 ## 中文說明
 
-拿鐵遊戲館的遊戲目錄，共 21 款遊戲，另有《餘震》敬請期待。已上架作品可在 itch.io 遊玩：https://latte-games99999.itch.io/
+拿鐵遊戲館的遊戲目錄，共 22 款遊戲，另有《餘震》敬請期待。已上架作品可在 itch.io 遊玩：https://latte-games99999.itch.io/
 
 ### 遊戲列表
 
@@ -27,13 +27,14 @@
 19. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
 20. [latte-dark-mmo](https://latte-games99999.itch.io/latte-dark-mmo)
 21. [latte-territory 拿鐵搶領土](https://latte-game-hall.github.io/latte-games/games/latte-territory.html)（39領土插旗戰鬥，FreeGame 投稿審核中：https://game.a6no1.cn/submit/status/?id=Z42DYZL5）
-22. 餘震（未上架，敬請期待）
+22. [latte-taipei-racing 拿鐵台北狂飆](https://latte-game-hall.github.io/latte-games/games/latte-taipei-racing.html)
+23. 餘震（未上架，敬請期待）
 
 ---
 
 ## English
 
-This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 21 games, with Aftershock coming soon. Released titles are playable on itch.io: https://latte-games99999.itch.io/
+This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 22 games, with Aftershock coming soon. Released titles are playable on itch.io: https://latte-games99999.itch.io/
 
 ### Game List
 
@@ -58,7 +59,8 @@ This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 21 game
 19. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
 20. [latte-dark-mmo](https://latte-games99999.itch.io/latte-dark-mmo)
 21. [latte-territory](https://latte-game-hall.github.io/latte-games/games/latte-territory.html) (Latte Territory — capture 39 territories; FreeGame submission in review: https://game.a6no1.cn/submit/status/?id=Z42DYZL5)
-22. 餘震 (Aftershock) — not yet released, coming soon
+22. [latte-taipei-racing](https://latte-game-hall.github.io/latte-games/games/latte-taipei-racing.html) (Latte Taipei Racing)
+23. 餘震 (Aftershock) — not yet released, coming soon
 
 ## itch.io
 
