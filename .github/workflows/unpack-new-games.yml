@@ -1,0 +1,59 @@
+name: Unpack new games
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack games and update catalog
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, shutil, zipfile
+          pairs=[('qi-che-guang-cheng-shi.zip','games/taipei-city-ride',68),('xiao-fang-jiu-yuan.zip','games/fire-rescue-taipei',57)]
+          snippet='<meta name="author" content="拿鐵遊戲館"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3171098071256775" crossorigin="anonymous"></script>'
+          for zname,dname,expected in pairs:
+              z=pathlib.Path(zname); dest=pathlib.Path(dname)
+              assert z.is_file(), f'missing {z}'
+              assert not dest.exists(), f'exists {dest}'
+              dest.mkdir(parents=True)
+              with zipfile.ZipFile(z) as zf:
+                  zf.extractall(dest)
+              mac=dest/'__MACOSX'
+              if mac.exists(): shutil.rmtree(mac)
+              for junk in dest.rglob('.DS_Store'): junk.unlink()
+              files=[p for p in dest.rglob('*') if p.is_file()]
+              print(dname, len(files))
+              assert len(files)==expected, f'{dname}: {len(files)} != {expected}'
+              index=dest/'index.html'
+              assert index.is_file(), f'no root index.html in {dname}'
+              s=index.read_text(encoding='utf-8')
+              if 'ca-pub-3171098071256775' not in s:
+                  s2,n=re.subn(r'<head[^>]*>', lambda m: m.group(0)+snippet, s, count=1)
+                  assert n==1, f'no head in {index}'
+                  index.write_text(s2,encoding='utf-8')
+              z.unlink()
+          p=pathlib.Path('index.html'); s=p.read_text(encoding='utf-8')
+          assert 'taipei-city-ride' not in s
+          cards='<li><a class="card" href="games/taipei-city-ride/">🚲 騎車逛城市</a></li>\n<li><a class="card" href="games/fire-rescue-taipei/">🚒 消防救援</a></li>\n'
+          anchor='<li><span class="card soon">'
+          assert anchor in s
+          p.write_text(s.replace(anchor,cards+anchor,1),encoding='utf-8')
+          p=pathlib.Path('README.md'); s=p.read_text(encoding='utf-8')
+          reps=[('共 22 款遊戲','共 24 款遊戲'),('featuring 22 games','featuring 24 games'),('23. 餘震（未上架，敬請期待）','23. [taipei-city-ride 騎車逛城市](https://latte-game-hall.github.io/latte-games/games/taipei-city-ride/)\n24. [fire-rescue-taipei 消防救援](https://latte-game-hall.github.io/latte-games/games/fire-rescue-taipei/)\n25. 餘震（未上架，敬請期待）'),('23. 餘震 (Aftershock) — not yet released, coming soon','23. [taipei-city-ride](https://latte-game-hall.github.io/latte-games/games/taipei-city-ride/) (Taipei City Ride)\n24. [fire-rescue-taipei](https://latte-game-hall.github.io/latte-games/games/fire-rescue-taipei/) (Fire Rescue)\n25. 餘震 (Aftershock) — not yet released, coming soon')]
+          for a,b in reps:
+              assert a in s, a
+              s=s.replace(a,b,1)
+          p.write_text(s,encoding='utf-8')
+          pathlib.Path('.github/workflows/unpack-new-games.yml').unlink()
+          print('done')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "拿鐵遊戲館"
+          git config user.email "374185414+latte-game-hall@users.noreply.github.com"
+          git add -A
+          git commit -m "上架《騎車逛城市》《消防救援》至 GitHub Pages — 拿鐵遊戲館"
+          git push
