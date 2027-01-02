@@ -26,8 +26,8 @@
 18. [latte-flame-dungeon](https://latte-games99999.itch.io/latte-flame-dungeon)
 19. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
 20. [latte-dark-mmo](https://latte-games99999.itch.io/latte-dark-mmo)
-21. [latte-territory 拿鐵搶領土](https://latte-game-hall.github.io/latte-games/games/latte-territory.html)（39領土插旗戰鬥，FreeGame 投稿審核中：https://game.a6no1.cn/submit/status/?id=Z42DYZL5）
-22. [latte-taipei-racing 拿鐵台北狂飆](https://latte-game-hall.github.io/latte-games/games/latte-taipei-racing.html)
+21. [latte-territory 搶領土](https://latte-game-hall.github.io/latte-games/games/latte-territory.html)（39領土插旗戰鬥，FreeGame 投稿審核中：https://game.a6no1.cn/submit/status/?id=Z42DYZL5）
+22. [latte-taipei-racing 台北狂飆](https://latte-game-hall.github.io/latte-games/games/latte-taipei-racing.html)
 23. [taipei-city-ride 騎車逛城市](https://latte-game-hall.github.io/latte-games/games/taipei-city-ride/)
 24. [fire-rescue-taipei 消防救援](https://latte-game-hall.github.io/latte-games/games/fire-rescue-taipei/)
 25. 餘震（未上架，敬請期待）
@@ -60,8 +60,8 @@ This is the game catalog of Latte Game Hall (拿鐵遊戲館), featuring 24 game
 18. [latte-flame-dungeon](https://latte-games99999.itch.io/latte-flame-dungeon)
 19. [latte-last-elevator](https://latte-games99999.itch.io/latte-last-elevator)
 20. [latte-dark-mmo](https://latte-games99999.itch.io/latte-dark-mmo)
-21. [latte-territory](https://latte-game-hall.github.io/latte-games/games/latte-territory.html) (Latte Territory — capture 39 territories; FreeGame submission in review: https://game.a6no1.cn/submit/status/?id=Z42DYZL5)
-22. [latte-taipei-racing](https://latte-game-hall.github.io/latte-games/games/latte-taipei-racing.html) (Latte Taipei Racing)
+21. [latte-territory](https://latte-game-hall.github.io/latte-games/games/latte-territory.html) (Territory — capture 39 territories; FreeGame submission in review: https://game.a6no1.cn/submit/status/?id=Z42DYZL5)
+22. [latte-taipei-racing](https://latte-game-hall.github.io/latte-games/games/latte-taipei-racing.html) (Taipei Racing)
 23. [taipei-city-ride](https://latte-game-hall.github.io/latte-games/games/taipei-city-ride/) (Taipei City Ride)
 24. [fire-rescue-taipei](https://latte-game-hall.github.io/latte-games/games/fire-rescue-taipei/) (Fire Rescue)
 25. 餘震 (Aftershock) — not yet released, coming soon
